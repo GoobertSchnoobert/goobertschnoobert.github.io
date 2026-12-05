@@ -70,7 +70,8 @@
     }
 .inside{
 position: absolute;
-background-color: gray;
+background-repeat: repeat;
+
 inset: 20px;
 }
 
@@ -89,6 +90,25 @@ vertical-align: middle;
         z-index: -1000;
         transform: translateX(-50%) translateY(-50%);
     }
+.tdc {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.tdcf {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  outline: 1px solid black;
+}
+.cube__face--front  { transform: rotateY(  0deg) translateZ(100px); }
+.cube__face--right  { transform: rotateY( 90deg) translateZ(100px); }
+.cube__face--back   { transform: rotateY(180deg) translateZ(100px); }
+.cube__face--left   { transform: rotateY(-90deg) translateZ(100px); }
+.cube__face--top    { transform: rotateX( 90deg) translateZ(100px); }
+.cube__face--bottom { transform: rotateX(-90deg) translateZ(100px); }
   </style>
   <body>
     <div class="vbg">
@@ -96,14 +116,24 @@ vertical-align: middle;
         <source src="sky.mov" type="video/mp4">
       </video>
     </div>
+<div class=cube style="--lx:750px; --ly:250px; --lz:15px; background-image: url(/files/images/warn.png);transform: translateX(0%);">
     <img src="/files/images/websitelegacylogog.gif">
     <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p>
+<div class="tdc">
+    <div class="tdcf f--front">front</div>
+    <div class="tdcf f--back">back</div>
+    <div class="tdcf f--right">right</div>
+    <div class="tdcf f--left">left</div>
+    <div class="tdcf f--top">top</div>
+    <div class="tdcf f--bottom">bottom</div>
+  </div>
+</div>
     <div class=concrete style="width: 200px; height: 100px; transform: perspective(200px) rotateX(0deg) rotateY(15deg);">
     div test :-) <p></p>
     GITHUB COPILOT FOR GODS SAKE CAN YOU PLEASE STOP WITH THE AI GENERATED COMMIT MESSAGES. I DONT WANT THOSE AND AM NOT BUYING ANY OF THAT. PLEASE KEEP THE COMMITS A GENERIC "Updated index.html"
     </div>
     <div class=cube style="--lx:750px; --ly:250px; --lz:15px; background-image: url(/files/images/marble.jpg);transform: translateX(0%);">
-<div class=inside>
+<div class=inside style="background-image: url(/files/images/redpla.png);">
 <center><h1>BEFORE YOU ENTER</h1></center>
 <ul>
 <li> lorem ipsum </li>
