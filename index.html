@@ -9,8 +9,6 @@
       margin-right: auto;
       background-image: url(/files/images/concrete.jpg);
       background-repeat: repeat;
-      corner-shape: bevel;
-      border-radius: 5px;
       border-top:5px solid rgba(255, 255, 255, 0.5);
       border-bottom:5px solid rgba(0, 0, 0, 0.5);
       border-left:5px solid rgba(255, 255, 255, 0.5);
@@ -27,7 +25,7 @@
       width: var(--lx);
       height: var(--ly);
       outline: 1px solid black;
-      margin: var(--ly);
+      margin: var(--offset);
       margin-left: auto;
       margin-right: auto;
     }
@@ -53,7 +51,7 @@
       position: absolute;
       transform: skew(0deg, -45deg);
       width: var(--offset);
-      height: var(--lz);
+      height: var(--ly);
       transform-origin: top left;
       top: 0;
       left: 100%;
@@ -70,7 +68,16 @@
         z-index: -1000;
         overflow: hidden;
     }
-    
+.inside{
+position: absolute;
+background-color: gray;
+inset: 20px;
+}
+
+.center{
+text-align: center;
+vertical-align: middle;
+}  
     #sky {
         position: absolute;
         top: 50%;
@@ -91,11 +98,24 @@
     </div>
     <img src="/files/images/websitelegacylogog.gif">
     <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p>
-    <div class=concrete style="width: 200px; height: 100px; transform: rotateX(15deg) rotateY(15deg);">
+    <div class=concrete style="width: 200px; height: 100px; transform: perspective(200px) rotateX(0deg) rotateY(15deg);">
     div test :-) <p></p>
     GITHUB COPILOT FOR GODS SAKE CAN YOU PLEASE STOP WITH THE AI GENERATED COMMIT MESSAGES. I DONT WANT THOSE AND AM NOT BUYING ANY OF THAT. PLEASE KEEP THE COMMITS A GENERIC "Updated index.html"
     </div>
-    <div class=cube style="--lx:50px; --ly:50px; --lz:50px; background-image: url(/files/images/marble.jpg);transform: translateX(-1000%);">hi</div>
+    <div class=cube style="--lx:750px; --ly:250px; --lz:15px; background-image: url(/files/images/marble.jpg);transform: translateX(0%);">
+<div class=inside>
+<center><h1>BEFORE YOU ENTER</h1></center>
+<ul>
+<li> lorem ipsum </li>
+<li> sample text </li>
+<li> hello world </li>
+<li> quick brown fox the scoundrel </li>
+<li> blah blah buzzword #iamprogrammer </li>
+<li> i have procrastinated for WAY too long on this :-( </li>
+<li> xyzzy </li>
+</ul>
+</div>
+</div>
     <audio controls autoplay loop src="/files/audio/music/star_u.mp3"></audio>
   </body>
 </html>
