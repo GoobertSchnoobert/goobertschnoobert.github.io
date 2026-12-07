@@ -71,7 +71,6 @@
 .inside{
 position: absolute;
 background-repeat: repeat;
-
 inset: 20px;
 }
 
@@ -95,20 +94,34 @@ vertical-align: middle;
   height: 100%;
   position: relative;
   transform-style: preserve-3d;
+animation: spincube 12s ease-in-out infinite;
 }
 
 .tdcf {
   position: absolute;
   width: 200px;
   height: 200px;
+perspective: 600px;
   outline: 1px solid black;
 }
-.cube__face--front  { transform: rotateY(  0deg) translateZ(100px); }
-.cube__face--right  { transform: rotateY( 90deg) translateZ(100px); }
-.cube__face--back   { transform: rotateY(180deg) translateZ(100px); }
-.cube__face--left   { transform: rotateY(-90deg) translateZ(100px); }
-.cube__face--top    { transform: rotateX( 90deg) translateZ(100px); }
-.cube__face--bottom { transform: rotateX(-90deg) translateZ(100px); }
+.f--front  { transform: rotateY(  0deg) translateZ(100px); }
+.f--right  { transform: rotateY( 90deg) translateZ(100px); }
+.f--back   { transform: rotateY(180deg) translateZ(100px); }
+.f--left   { transform: rotateY(-90deg) translateZ(100px); }
+.f--top    { transform: rotateX( 90deg) translateZ(100px); }
+.f--bottom { transform: rotateX(-90deg) translateZ(100px); }
+
+@keyframes spincube {
+
+  from {
+    transform: rotateY(0deg) rotateX(0deg);
+  }
+  to {
+    transform: rotateY(360deg) rotateX(360deg);
+  }
+
+
+}
   </style>
   <body>
     <div class="vbg">
@@ -116,9 +129,10 @@ vertical-align: middle;
         <source src="sky.mov" type="video/mp4">
       </video>
     </div>
-<div class=cube style="--lx:750px; --ly:250px; --lz:15px; background-image: url(/files/images/warn.png);transform: translateX(0%);">
+<div class=cube style="--lx:750px; --ly:750px; --lz:15px; background-image: url(/files/images/marble.jpg);transform: translateX(0%);">
     <img src="/files/images/websitelegacylogog.gif">
     <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p>
+<center><h1>SICK CSS CUBE GO!!!!!!!!!!!!!!!!!!!!!! <p>SICK CSS CUBE GO!!!!!!!!!!!!!!!!!!!!!! <p>SICK CSS CUBE GO!!!!!!!!!!!!!!!!!!!!!! <p>SICK CSS CUBE GO!!!!!!!!!!!!!!!!!!!!!! <p></h1></center>
 <div class="tdc">
     <div class="tdcf f--front">front</div>
     <div class="tdcf f--back">back</div>
@@ -132,7 +146,7 @@ vertical-align: middle;
     div test :-) <p></p>
     GITHUB COPILOT FOR GODS SAKE CAN YOU PLEASE STOP WITH THE AI GENERATED COMMIT MESSAGES. I DONT WANT THOSE AND AM NOT BUYING ANY OF THAT. PLEASE KEEP THE COMMITS A GENERIC "Updated index.html"
     </div>
-    <div class=cube style="--lx:750px; --ly:250px; --lz:15px; background-image: url(/files/images/marble.jpg);transform: translateX(0%);">
+    <div class=cube style="--lx:750px; --ly:250px; --lz:15px; background-image: url(/files/images/warn.png);transform: translateX(0%);">
 <div class=inside style="background-image: url(/files/images/redpla.png);">
 <center><h1>BEFORE YOU ENTER</h1></center>
 <ul>
